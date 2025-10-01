@@ -1,0 +1,1986 @@
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.carousel-wrapper {
+    position: relative;
+    height: 100vh;
+    .carousel {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-size: cover;  
+        background-position: center;
+        opacity: 0;
+        transition: opacity 2s ease-in-out, z-index 2ms ease-in-out; 
+        .contening{
+            height:  400px;
+            width: 90%;
+            margin: auto;
+            margin-top: 200px;
+            text-align: center;
+           .line{
+            .center_line{
+
+            }
+            h5{
+             text-transform: uppercase;
+             color: rgb(247, 255, 255);
+             font-size: small;
+             letter-spacing: 8px;
+             margin-bottom: 20px;
+            }
+           } 
+           h1{
+            color: rgb(247, 255, 255);
+            text-transform: uppercase;
+            font-size: 45px;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+            span{
+              color: rgb(255, 212, 20);
+            }
+           }
+           p{
+             color: rgb(247, 255, 255);
+             font-size: 18px;
+           }
+           .btn1{
+              button{
+                padding: 10px 20px;
+                border-radius: 30px;
+                background-color: rgb(255, 212, 20);
+                color: rgb(247, 255, 255);
+                border: thin solid rgb(255, 212, 20);
+                width: 150px;
+                font-family: "Lora", serif;
+              }
+              .btn_trans{
+                background-color: transparent;
+                color: rgb(255, 212, 20);
+                &:hover{
+                    background-color: rgb(255, 212, 20);
+                    color: rgb(247, 255, 255);  
+                }
+              }
+           }
+        }
+    } 
+    .carousel.visible {
+        opacity: 1;
+    }
+}
+.content{
+    position: absolute;
+    top: 0%;
+    width: 100%;
+    color:rgb(247, 255, 255);
+    z-index: 2;
+    nav{
+           background-color: rgb(0, 0, 0); 
+        .container-fluid{
+            padding-block: 10px;
+            #nav_img{
+                display: flex;
+                img{
+                   height: 50px;
+                   width: 45px;
+               }
+                h3{
+                  font-size: 45px;
+                  font-family:"Tangerine", cursive;
+                  font-style: normal;;
+                  font-weight: 500;
+                  font-style: normal;
+                  text-transform: capitalize;
+                  color: rgb(247, 255, 255);
+                  margin-top: 9px;
+                }
+            }
+            button{
+                border: thin solid rgb(156, 156, 156);
+            }
+            #collapsibleNavbar{
+                ul{
+                    li{
+                        line-height: 25px;
+                        a{
+                            color: rgb(247, 255, 255);
+                            text-transform: uppercase;
+                            font-size: 12px;
+                        }
+                        .txt_navdeco{
+                           border-bottom: 2px  solid transparent;
+                           width: 15%;
+                        }
+                        &:hover .txt_navdeco{
+                            border-bottom: 2px solid rgb(255, 212, 20);
+
+                           }
+                        
+                    }
+                }
+            }
+        }
+    }
+       
+}
+#about{
+    width: 95%;
+    margin: auto;
+    .welcome{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        .welcome_img{
+            height: 600px;
+        }
+        .img{
+            background-image: url(../program_images/img17.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: relative;
+        }
+        .comed{
+            .text{
+                h3{
+                    text-transform: uppercase;
+                    font-size: 28px;
+                    font-family: "Lora", serif;
+                    margin-block: 30px;
+                    line-height: 45px;
+                    font-weight: 600;
+                    span{
+                      color: rgb(255, 212, 20); 
+                    }
+                }
+                p{
+                    color:rgb(158, 158, 158);
+                    line-height: 30px;
+                    font-weight: 600;
+                    ion-icon{
+                        color: rgb(255, 212, 20);
+                    }
+                }
+            }
+        }
+    }
+    .number {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        flex-wrap: wrap;
+        .counter {
+            text-align: center;
+            height: 300px;
+            border-bottom: thin solid rgb(221, 211, 211);
+            img{
+              height: 20%;
+              width: 18%;
+              margin-top: 50px;
+            }
+            h1 {
+                font-size: 2rem;
+                font-weight: 1000;
+                margin: 10px 0;
+                font-family: "Lora", serif;
+              }
+              h4{
+                font-family: "Lora", serif;
+                font-size: 18px;
+                color: rgb(158, 158, 158);
+              }
+          }
+      }
+    .services{
+        .service{
+            text-align: center;
+            .service_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+        .service_pary{
+            display: flex;
+            flex-direction: column;
+            .service_paryer{
+                height: 250px;
+                text-align: center;
+                img{
+                    height: 20%;
+                    width: 18%;
+                    margin-top: 20px;
+                }
+                h3{
+                  font-family: "lora", serif;
+                  font-weight: 100;
+                  margin-top: 20px;
+                }
+                p{
+                    font-family: "Lora", serif;
+                    color: rgb(158, 158, 158);
+                    line-height: 30px;
+                    margin-top: 20px;
+                }
+            }
+        }
+    }    
+}
+#sermons{
+    width: 95%;
+    margin: auto;
+    .services{
+        .service{
+            text-align: center;
+            .service_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+    }
+    .watch_down{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        .watching{
+            height: 700px;
+            text-align: center;
+            .watch_img{ 
+                border: thin solid transparent;
+                height: 80%;
+                background-image: url(../program_images/img19.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+                .img-watch{
+                    border: thin solid rgb(158, 158, 158);
+                    height: 95%;
+                    width: 95%;
+                    margin: auto;
+                    margin-top: 13px;
+                    text-align: center;
+                    padding-inline: 100px;
+                    padding-block: 200px;
+                    h5{
+                        color: rgb(247, 255, 255);
+                        font-size: small;
+                        text-transform: uppercase;
+                        letter-spacing: 0.3rem;
+                    }
+                    h3{
+                        color: rgb(247, 255, 255);
+                        font-size: 38px;
+                        font-family:"Tangerine", cursive;
+                        font-style: normal;;
+                        font-weight: 700;
+                    }
+                    button{
+                        background-color: transparent;
+                        color: rgb(247, 255, 255);
+                        border: thin solid rgb(247, 255, 255);
+                        border-radius: 6px;
+                        width: 150px;
+                        padding: 10px;
+                        text-transform: uppercase;
+                        font-size: small;
+                        font-weight: 600;
+                        margin-top: 10px;
+                        ion-icon{
+                           color: rgb(247, 255, 255);
+                        }
+                        &:hover{
+                            background-color: rgb(255, 212, 20);
+                            transition: all 1s ease-in-out;
+                        }
+                    }
+                }
+            }
+            h3{
+              font-family: "Lora", serif;
+              margin-block: 20px;
+            }
+            p{
+              font-size: small;
+              letter-spacing: .2rem;
+              color: rgb(158, 158, 158);
+            }
+            .child-2{
+               background-image: url(../program_images/ima.9.jpg);
+            }
+            .child-3{
+               background-image: url(../program_images/ima.6.jpg);
+            }
+            .child-4{
+              background-image: url(../program_images/img6.jpg);
+            }
+            .child-5{
+               background-image: url(../program_images/ima.7.jpg);
+            }
+            .child-6{
+               background-image: url(../program_images/img7.jpg);
+               background-size: cover;
+            }
+        }
+    }
+}
+#Events{
+  width: 100%;
+  margin: auto;
+  .cause{
+      height: 400px;
+      background-image: url(../program_images/dark8.jpg);
+      margin-top: 40px;
+      background-attachment: scroll;
+
+      .contacts{
+          text-align: center;
+          position: relative;
+          top: 450px;
+          .contact_line{
+          }
+          h5{
+              text-transform: uppercase;
+              color: rgb(158, 158, 158);
+              font-size: small;
+              letter-spacing: 8px;
+              margin-top: 100px;
+          }
+      }
+      h1{
+         text-align: center;
+         text-transform: uppercase;
+          font-size: 23px;
+          font-weight: bold;
+          font-family: "Lora", serif;
+          margin-top: 20px;
+          color: rgb(0, 0, 0);
+          position: relative;
+          top: 450px;
+      }
+  
+  }
+  .events{
+      border: thin solid transparent;
+      margin-top: 170px;
+      background-color: rgb(247, 249, 250);
+      .event{
+          display: flex;
+          justify-content: center;
+          padding: 20px;
+          .event-img{
+              border:  thin solid transparent;
+              width: 200px;
+              img{
+                width: 100%;
+                height: 100%;
+              }
+          }
+          .event-text{
+              border:  thin solid rgb(232, 227, 227);
+              width: 200px;
+              padding: 15px;
+              background-color: rgb(255, 255, 255);
+             #trans{
+              border: thin solid transparent; 
+              padding: 0;
+              margin-top: 17px;
+              position: relative;
+              right: 20px;
+              h4{
+               border: thin solid rgb(255, 212, 20);
+               width: 170px;
+               text-align: center;
+               background-color: rgb(255, 212, 20);
+               color: rgb(247, 255, 255);
+               font-size: medium;
+               line-height: 25px;
+               letter-spacing: .3rem;
+               margin: -8px;
+              }
+              ion-icon{
+                  height: 23px;
+                  width: 23px;
+                  transform: rotate(49deg);
+                  color: rgb(213, 170, 84);
+                  margin: -8px;
+                  position: absolute;
+                  left: -4px;
+                  top: 44px;
+              }
+             } 
+             h3{
+              margin-block: 30px;
+              font-family: "lora", serif;
+              font-size: 21px;
+              font-weight: 300;
+              line-height: 35px;
+             }
+             p{
+              line-height: 30px;
+              font-family: "Lobster";
+              font-weight: 100;
+              letter-spacing: 1px;
+              color: rgb(158, 158, 158);
+              ion-icon{
+                color: rgb(158, 158, 158);
+              }
+              span{
+                color: rgb(255, 212, 20);  
+              }
+             }
+             button{
+               border-radius: 20px;
+               background-color: rgb(255, 212, 20);
+               color: rgb(247, 255, 255);
+               border-color: transparent;
+               padding: 5px 15px;
+               line-height: 30px;
+               font-family: "Lobster";
+               font-weight: 100;
+               letter-spacing: 1px;
+             }
+          }
+      }
+  }
+ 
+}
+#causes{
+    width: 100%;
+    margin: auto;
+    .cause{
+        .contacts{
+            text-align: center;
+            .contact_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+    }
+    .causer{
+      .causeing{
+        border: thin solid transparent;
+        width: 95%;
+        margin: auto;
+        .cause-text{
+          border:  thin solid transparent;
+          display: flex;
+          flex-direction: column;
+          flex-wrap: wrap;
+          justify-content: center;
+          .cause-txt{
+            img{
+              width: 100%;
+              height: 80%;
+            }
+            h4{
+              margin-block: 20px;
+              font-family:  "lora", serif;
+              font-size: 19px;
+              font-weight: 900;
+              margin-left: 20px;
+              color: rgb(0, 0, 0);
+            }
+            .i-con{
+              margin-left: 20px;
+              h5{
+
+              }
+              ion-icon{
+
+              }
+            }
+            h6{
+              margin-left: 20px;
+              margin-top: 10px;
+              color: rgb(158, 158, 158);
+              span{
+                color: rgb(113, 109, 109);
+              }
+            }
+            p{
+              margin-left: 20px;
+              color: rgb(158, 158, 158);
+              margin-block: 30px;
+              line-height: 35px;
+            }
+            button{
+              margin-left: 20px;
+              border-radius: 15px;
+              padding: 8px 15px;
+              margin-bottom: 30px;
+              background-color: rgb(255, 212, 20);
+              color: rgb(247, 255, 255);
+              border: thin solid rgb(255, 212, 20);
+            }
+          }
+          .txt-1{
+            .i-con{
+              h5{
+                margin-bottom: -8px;
+                font-size: small;
+                margin-left: 120px;
+              }
+              ion-icon{
+                margin-bottom: -8px;
+                margin-top: -8px;
+                color: rgb(255, 212, 20);
+                margin-left: 120px;
+              }
+            }
+          }
+          .txt-2{
+            .i-con{
+              h5{
+                margin-bottom: -8px;
+                font-size: small;
+                margin-left: 150px;
+              }
+              ion-icon{
+                margin-bottom: -8px;
+                margin-top: -8px;
+                color: rgb(255, 212, 20);
+                margin-left: 150px;
+              }
+            }
+          }
+          .txt-3{
+            .i-con{
+              h5{
+                margin-bottom: -8px;
+                font-size: small;
+                margin-left: 250px;
+              }
+              ion-icon{
+                margin-bottom: -8px;
+                margin-top: -8px;
+                color: rgb(255, 212, 20);
+                margin-left: 250px;
+              }
+            }
+          }
+          .txt-4{
+            .i-con{
+              h5{
+                margin-bottom: -8px;
+                font-size: small;
+                margin-left: 250px;
+              }
+              ion-icon{
+                margin-bottom: -8px;
+                margin-top: -8px;
+                color: rgb(255, 212, 20);
+                margin-left: 250px;
+              }
+            }
+          }
+
+        }
+        .cause-over{
+          position: relative;
+          top: 50px;      
+          margin-top: 50px;
+          height: 400px;
+          padding: 15px;
+          background-color: rgb(30, 28, 28);
+          h1{
+            color: rgb(247, 255, 255);
+            font-family: "lora", serif;
+            font-size: 35px;
+            span{
+              color: rgb(255, 212, 20);
+            }
+          }
+          p{
+           color: rgb(158, 158, 158);
+           line-height: 30px;
+          }
+          button{
+            padding: 15px;
+            border-radius: 20px;
+            background-color: rgb(0, 0, 0);
+            color: rgb(247, 255, 255);
+            border-color: transparent;
+          }
+        }
+      }
+      .causeings{
+        border: thin solid transparent;
+        height: 650px;
+        background-image: url(../program_images/dark1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+       .causeing-img{
+        margin-top: 180px;
+        width: 95%;
+        padding: 20px;
+        img{
+         height: 100px;
+         width: 120px;
+         margin-block: 20px;
+        }
+        .text{
+          h2{
+           color: rgb(247, 255, 255);
+           font-family:  "Tangerine", cursive;
+           font-size: 40px;
+          }
+          p{
+            color: rgb(255, 212, 20);
+            line-height: 30px;
+            font-family: "Lobster", sans-serif;
+            letter-spacing: 1.5px;
+            font-weight: 100;
+          }
+          h3{
+            color: rgb(125, 106, 99);
+            font-family: "Lobster", sans-serif;
+            letter-spacing: 1.5px;
+            span{
+              color: rgb(247, 255, 255);
+            }
+          }
+        }
+       } 
+      }
+    }
+
+}
+#bloging{
+    width: 95%;
+    margin: auto;
+    .blogs{
+        .contacts{
+            text-align: center;
+            .contact_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+    }
+    .blog{
+        margin-top: 50px;
+        .bloger{
+            img{
+              width: 100%;
+            }
+            h3{
+              font-family: "lora", serif;
+              font-size: 20px;
+              font-weight: 400;
+              color: rgb(0, 0, 0);
+              margin-block: 10px;
+              &:hover{
+                color: rgb(255, 212, 20);
+                transition: all 1s ease-in-out;
+              }
+            }
+            p{
+                color: rgb(158, 158, 158);
+                text-align: left;
+                font-family: "Lora", serif;
+                margin-block: 30px;
+                line-height: 30px;
+                a{
+                    text-decoration: none;
+                    color: rgb(131, 126, 126);
+                    right: 10px;
+                    top: -50px;
+                    ion-icon{
+                      color: rgb(131, 126, 126);
+                    } 
+                 }
+            }
+            .para{
+                display: flex;
+                justify-content: space-between;
+                height: 45px;
+                margin-bottom: 40px;
+                button{
+                    border-radius: 15px;
+                    width: 120px;
+                    color: rgb(247, 255, 255);
+                    background-color: rgb(255, 212, 20);
+                    border-color: transparent;
+                    ion-icon{
+                    }
+                }
+                p{
+                    color: rgb(158, 158, 158);
+                    font-family: "Lora", serif;
+                    line-height: 30px;
+                    margin-bottom: 40px;
+                    a{
+                        text-decoration: none;
+                        color: rgb(131, 126, 126);
+                        right: 10px;
+                        top: -50px;
+                        ion-icon{
+                          color: rgb(131, 126, 126);
+                        } 
+                     }
+            }
+           
+            
+        }
+    }
+}
+}
+#Pastors{
+    width: 95%;
+    margin: auto;
+    .pastoring{
+        .pastor{
+            text-align: center;
+            .pastor_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+    }
+    .pastor-img{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        border: thin solid transparent;
+        .pastors-img{
+            border: thin solid transparent;
+            text-align: center;
+            img{
+              height: 450px;
+            }
+            h4{
+                text-transform: capitalize;
+                font-family: "Lora", serif;
+                line-height: 45px;
+                font-weight: 400;
+            }
+            h5{
+               text-transform: uppercase;
+               font-family: "Lora", serif;
+               font-size: small;
+               letter-spacing: .2rem;
+               color: rgb(158, 158, 158);
+            }
+            a{
+                ion-icon{
+                    color: rgb(0, 0, 0);
+                }
+            }
+        }
+    }
+}
+#contact{
+    width: 95%;
+    margin: auto;
+    .contacting{
+        .contacts{
+            text-align: center;
+            .contact_line{
+            }
+            h5{
+                text-transform: uppercase;
+                color: rgb(158, 158, 158);
+                font-size: small;
+                letter-spacing: 8px;
+                margin-top: 90px;
+            }
+        }
+        h1{
+           text-align: center;
+           text-transform: uppercase;
+            font-size: 23px;
+            font-weight: bold;
+            font-family: "Lora", serif;
+            margin-bottom: 20px;
+        }
+        p{
+          color: rgb(158, 158, 158);
+          text-align: center;
+          font-family: "Lora", serif;
+          margin-block: 30px;
+          line-height: 30px;
+        }
+    }
+    .form{
+        background-color: rgb(247, 243, 243);
+        padding: 15px;
+        #form_contact{
+            margin-block: 30px;
+            .form-cantacts{
+                h3{
+                      text-transform: capitalize;
+                         color: rgb(0, 0, 0);
+                         font-weight: 300;
+                         margin-bottom: 10px;
+                         font-family:"Lora", serif;
+                    ion-icon{
+                        color: rgb(255, 212, 20);
+                        margin-top: 10px;
+                    }
+                }
+                p{
+                    color: rgb(158, 158, 158);
+                    font-family: "Lora", serif;
+                    margin-block: 10px;
+                    line-height: 30px; 
+                    a{
+                       color: rgb(255, 212, 20);
+                       text-decoration: none;
+                    }
+                }
+            }
+        }
+        #form_form{
+            form{
+                .mb-3{
+                    input{
+                       padding: 15px;
+                       &::placeholder{
+                         text-transform: capitalize;
+                         color: rgb(158, 158, 158);
+                         font-size: 15px;
+                         font-family:"Lora", serif;
+                       }
+                    }
+                }
+                .form-control{
+                    padding: 18px;
+                    text-transform: capitalize;
+                    color: rgb(158, 158, 158);
+                    font-size: 15px;
+                    font-family:"Lora", serif;
+                }
+                .btn{
+                   background-color: rgb(255, 212, 20);
+                   color: rgb(247, 255, 255);
+                   border: thin solid rgb(255, 212, 20);
+                   border-radius: 10px;
+                   width: 100%;
+                   margin-top: 20px; 
+                }
+            }
+        }
+    }
+    .video {
+      width: 100%;
+      height: 400px;
+      overflow: hidden;
+      position: relative;
+      video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    }
+    .gallery{
+        .gallery-img{
+            height: 470px;
+            width: 100%;
+            cursor: zoom-in;
+            img{
+              height: 100%;
+              width: 100%;
+            }
+            a{ 
+                position: relative;
+                border:  thin solid transparent;
+                bottom: 250px;
+                left: 150px;
+                padding: 15px;
+                border-radius: 50%;
+                cursor: zoom-in;
+                ion-icon{
+                   color: transparent;
+                }
+            }
+            &:hover a{
+                background-color: rgb(255, 212, 20);
+                transition: all 1s ease-in-out;
+                ion-icon{
+                    color: rgb(247, 255, 255);
+                    transition: all 1s ease-in-out;
+                }
+            }
+        }
+    }
+  
+}
+footer{
+    background-color: rgb(28, 26, 26);
+    padding: 10px 10px;
+    #foot_parent{
+        display: flex;
+        flex-direction: column;
+        .foot_child{
+            height: 400px;
+        }
+        .child1{
+            h3{
+                margin-block: 70px;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+              span{
+                color: rgb(255, 212, 20);
+              }
+            }
+            p{
+                color: rgb(181, 177, 180);
+                font-size: 19.5px;
+                line-height: 30px;
+                text-align: left;
+            }
+            a{
+                margin-inline: 5px;
+                text-decoration: none;
+                ion-icon{  
+                    height: 30px;
+                    width: 30px;
+                    padding: 10px 10px;
+                    border-radius: 50%;
+                    margin-block: 50px;
+                    color: rgb(173, 172, 172);
+                    background-color: rgb(51, 49, 49);
+                    transition: all 450ms ease-in-out; 
+                    &:hover{
+                        transform: rotate(360deg);
+                        box-shadow: 0 0 20px rgb(255, 212, 20);
+                         
+                    }
+                }
+            }
+        }
+        & :nth-child(2){
+            h3{
+                margin-bottom:60px ;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+            }
+            ul{
+                list-style:none ;
+                margin: 0 !important;
+                padding: 0 !important;
+                li{
+                    color: rgb(173, 172, 172) ;
+                    font-size: 19.5px;
+                    line-height: 45px;
+                    text-align: start;
+                    a{
+                        color: rgb(173, 172, 172) ;
+                        text-decoration: none;
+                        font-size: 19.5px;
+                        line-height: 30px;
+                    }
+                    &:hover a{
+                        color: rgb(255, 212, 20);
+                        transition: all 1.5s ease-in-out;
+                    }
+                }
+             
+            }
+            
+        }
+        .child3{
+            height: 450px;
+            h3{
+                margin-block:40px ;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+            }
+            ul{
+                list-style:none ;
+                margin: 0 !important;
+                padding: 0 !important;
+                li{
+                    color: rgb(173, 172, 172) ;
+                    font-size: 19.5px;
+                    line-height: 45px;
+                    a{
+                        color: rgb(173, 172, 172) ;
+                        text-decoration: none;
+                        font-size: 19.5px;
+                        line-height: 30px;
+                    }
+                    &:hover a{
+                        color: rgb(255, 212, 20);
+                        transition: all 1.5s ease-in-out;
+                    }
+                }
+             
+            }
+        }
+        .child4{
+            height: 300px;
+           h3{
+            margin-block:40px ;
+            font-size: 30px;
+            color: rgb(235, 241, 255);
+            font-family: "lora", serif;
+           }
+          div{
+            margin-bottom: 30px;
+            h4{
+                color: rgb(89, 88, 88);
+                font-size: 20px;
+                line-height: 30px;
+                span{
+                    color: rgb(255, 212, 20);
+                }
+               }
+          }
+        }
+    }
+    p{
+        color: rgb(181, 177, 180);
+        font-size: 19.5px;
+        line-height: 30px;
+        text-align: center;
+        margin-block: 20px;
+        span{
+            a{
+                color: rgb(181, 177, 180);
+                text-decoration: none;
+            }
+            &:hover a{
+                color: rgb(255, 212, 20);
+                transition: all 1.5s ease-in-out;
+            }
+        }
+        ion-icon{
+            position: relative;
+            top: 5px;
+            color: rgb(181, 177, 180);
+        }
+    }
+}
+
+
+@media screen and (min-width:768px) {
+     
+    .carousel-wrapper {
+        .carousel {
+            .contening{
+                width: 40%;
+               .line{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .center_line{
+                    border-bottom:1.5px solid rgb(247, 255, 255);
+                    width: 130px;
+                    margin-bottom: 25px;
+
+                }
+                h5{
+                 
+                }
+               } 
+               h1{
+                
+                span{
+                 
+                }
+               }
+               p{
+                
+               }
+               .btn1{
+                  button{
+                    margin-top:20px ;
+                    
+                  }
+                  .btn_trans{
+                    
+                    &:hover{
+                        
+                    }
+                  }
+               }
+            }
+        } 
+        .carousel.visible {
+            opacity: 1;
+        }
+    }
+    .content{
+        nav{
+            background-color: transparent !important;  
+            .container-fluid{
+                #nav_img{
+                     margin-left: 80px;
+                    img{
+                       
+                   }
+                    h3{
+                     font-weight: 700;
+                     color: rgb(247, 255, 255);
+                    }
+                }
+                button{
+        
+                }
+                #collapsibleNavbar{
+                    ul{
+                        margin-left: 30% ;
+                        li{
+                            
+                            a{
+                              padding-inline: 25px; 
+                              color: rgb(247, 255, 255);
+                              font-weight: 700;
+
+                            }
+                            &:hover .txt_navdeco{
+                               display: none;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+           
+    }
+    #about{
+        width: 100%;
+        .welcome{
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: center;
+            .welcome_img{
+                height: 600px;
+                width: 95%;
+            }
+            .img{
+                background-position: center;
+                width: 100%;
+            }
+            .comed{
+                .text{
+                    width: 70%;
+                    margin-left: 50px;
+                    margin-top: 60px;
+                    h3{
+                        span{
+        
+                        }
+                    }
+                    p{
+                        ion-icon{
+                        }
+                    }
+                }
+            }
+        }
+        .number {
+            flex-direction: row !important;
+            flex-wrap: nowrap;
+            justify-content: center;
+            .counter {
+                border-right: thin solid rgb(158, 158, 158);
+                border-top: thin solid rgb(158, 158, 158);
+                width: 380px;
+                height: 250px !important;
+                img{
+                  height: 70px;
+                  width: 60px;
+                  margin-top: 50px;
+                }
+                h1 {
+                
+                  }
+                  h4{
+            
+                  }
+              }
+          }
+        .services{
+            .service{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .service_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+            .service_pary{
+                flex-direction: row;
+                width: 80%;
+                margin: auto;
+                .service_paryer{
+                    border: thin solid transparent;
+                    height: 300px;
+                    img{
+                      margin-top: 30px;
+                    }
+                    h3{
+                      font-size: 20px;
+                    }
+                    p{
+                       font-weight: 500; 
+                    }
+                }
+            }
+        }   
+    }   
+    #sermons{
+        width: 100%;
+        .services{
+            .service{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .service_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+        }
+        .watch_down{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            .watching{
+                height: 600px;
+                width: 380px;
+                text-align: center;
+                .watch_img{ 
+                    border: thin solid transparent;
+                    height: 80%;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    .img-watch{
+                        border: thin solid rgb(180, 176, 176);
+                        height: 95%;
+                        width: 95%;
+                        margin: auto;
+                        margin-top: 13px;
+                        padding-inline: 0;
+                        h5{
+                            color: rgb(247, 255, 255);
+                            font-size: small;
+                            text-transform: uppercase;
+                            letter-spacing: 0.3rem;
+                        }
+                        h3{
+                            color: rgb(247, 255, 255);
+                            font-size: 38px;
+                            font-family:"Tangerine", cursive;
+                            font-style: normal;;
+                            font-weight: 700;
+                        }
+                        button{
+                            width: 120px;
+                            padding: 8px;
+                            text-transform: uppercase;
+                            font-size: small;
+                            font-weight: 600;
+                            ion-icon{
+                            }
+                        }
+                    }
+                }
+                h3{
+                  font-family: "Lora", serif;
+                  margin-block: 20px;
+                  font-size: 25px;
+                }
+                p{
+                  font-size: small;
+                  letter-spacing: .2rem;
+                  color: rgb(158, 158, 158);
+                }
+                
+            }
+        }
+    }  
+    #Events{
+      width: 100%;
+      .cause{
+          .contacts{
+              display: flex;
+              justify-content: center;
+              gap: 1rem;
+              position: relative;
+              top: 50px;
+              .contact_line{
+                border-bottom: 1px solid rgb(158, 158, 158);
+                width: 130px;
+                margin-bottom: 15px;
+              }
+              h5{
+  
+              }
+          }
+          h1{
+           font-size: 35px;
+           text-transform: capitalize;
+           position: relative;
+           top: 50px;
+           color: rgb(247, 255, 255);
+          }
+      }
+      .events{
+          display: flex;
+          justify-content: center;
+          flex-direction: row;
+          flex-wrap: wrap;
+          position: relative;
+          top: -85px;
+          background-color: transparent;
+          margin-top: 0;
+          .event{
+              width: 500px;
+              padding: 10px;
+              .event-img{
+                  width: 230px;
+                  img{
+                    height: 95%;
+                    position: relative;
+                    top: 21px;
+                  }
+              }
+              .event-text{
+                  width: 230px;
+                 #trans{
+                  h4{
+                    width: 220px;
+                  }
+                  ion-icon{
+                    top: 18px;
+                    left: -3.3px;
+                  }
+                 } 
+                 h3{
+
+                 }
+                 p{
+                  ion-icon{
+
+                  }
+                  span{
+
+                  }
+                 }
+                 button{
+
+                 }
+              }
+          }
+      }
+      
+  }   
+    #causes{
+        width: 100%;
+        .cause{
+            .contacts{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .contact_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+        }
+        .causer{
+          .causeing{
+            border: thin solid transparent;
+            width: 95%;
+            margin: auto;
+            .cause-text{
+              border:  thin solid transparent;
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              justify-content: center;
+              gap: 2rem;
+              height: 700px;
+              .cause-txt{
+                height: 500px;
+                width: 270px;
+                img{
+                  width: 100%;
+                  height: 57%;
+                }
+                h4{
+          
+                }
+                .i-con{
+                  margin-left: 20px;
+                  h5{
+    
+                  }
+                  ion-icon{
+    
+                  }
+                }
+                h6{
+                  margin-top: 40px;
+                  margin-left: 20px;
+                  font-size: small;
+                  color: rgb(158, 158, 158);
+                  span{
+                    color: rgb(113, 109, 109);
+                  }
+                }
+                p{
+                  margin-left: 20px;
+                  color: rgb(158, 158, 158);
+                  margin-block: 30px;
+                  line-height: 35px;
+                }
+                button{
+                  margin-left: 20px;
+                  border-radius: 15px;
+                  padding: 8px 15px;
+                  margin-bottom: 30px;
+                  background-color: rgb(255, 212, 20);
+                  color: rgb(247, 255, 255);
+                  border: thin solid rgb(255, 212, 20);
+                }
+              }
+              .txt-1{
+                .i-con{
+                  h5{
+                    margin-left: 80px;
+                  }
+                  ion-icon{
+                    margin-left: 80px;
+                  }
+                }
+              }
+              .txt-2{
+                .i-con{
+                  h5{
+                    margin-left: 105px;
+                  }
+                  ion-icon{
+                    margin-left: 105px;
+                  }
+                }
+              }
+              .txt-3{
+                .i-con{
+                  h5{
+                    margin-left: 176px;
+                  }
+                  ion-icon{
+                    margin-left: 176px;
+                  }
+                }
+              }
+              .txt-4{
+                .i-con{
+                  h5{
+                    margin-left: 176px;
+                  }
+                  ion-icon{
+                    margin-left: 176px;
+                  }
+                }
+              }
+    
+            }
+            .cause-over{
+              position: relative;
+              top: 50px;      
+              height: 280px;
+              padding: 47px;
+              background-color: rgb(30, 28, 28);
+              width: 60%;
+              margin: auto;
+              h1{
+                color: rgb(247, 255, 255);
+                font-family: "lora", serif;
+                font-size: 30px;
+                span{
+                  color: rgb(255, 212, 20);
+                }
+              }
+              p{
+               color: rgb(158, 158, 158);
+               line-height: 30px;
+              }
+              button{
+                padding: 15px;
+                border-radius: 20px;
+                background-color: rgb(0, 0, 0);
+                color: rgb(247, 255, 255);
+                border-color: transparent;
+              }
+            }
+          }
+          .causeings{
+            border: thin solid transparent;
+            height: 450px;
+            background-image: url(../program_images/dark4.jpg);
+           .causeing-img{
+            margin-top: 110px !important;
+            width: 60%;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 6rem;
+            margin: auto;
+            img{
+             height: 100px;
+             width: 120px;
+             margin-block: 20px;
+            }
+            .text{
+              h2{
+               color: rgb(247, 255, 255);
+               font-family:  "Tangerine", cursive;
+               font-size: 40px;
+              }
+              p{
+                color: rgb(255, 212, 20);
+                line-height: 30px;
+                font-family: "Lobster", sans-serif;
+                letter-spacing: 1.5px;
+                font-weight: 100;
+              }
+              h3{
+                color: rgb(125, 106, 99);
+                font-family: "Lobster", sans-serif;
+                letter-spacing: 1.5px;
+                span{
+                  color: rgb(247, 255, 255);
+                }
+              }
+            }
+           } 
+          }
+        }
+        
+    } 
+    #bloging{
+        width: 100%;
+        .blogs{
+            .contacts{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .contact_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+        }
+        .blog{
+            display: flex;
+            justify-content: center;
+            flex-direction: row;
+            gap: 3rem;
+            .bloger{
+                width: 350px;
+                height: 670px;
+                img{
+                  width: 100%;
+                }
+                h3{
+                  font-family: "lora", serif;
+                  font-size: 20px;
+                  font-weight: 400;
+                  color: rgb(0, 0, 0);
+                  margin-block: 10px;
+                  &:hover{
+                    color: rgb(255, 212, 20);
+                    transition: all 1s ease-in-out;
+                  }
+                }
+                p{
+                    color: rgb(158, 158, 158);
+                    text-align: left;
+                    font-family: "Lora", serif;
+                    margin-block: 30px;
+                    line-height: 30px;
+                    a{
+                        text-decoration: none;
+                        color: rgb(131, 126, 126);
+                        right: 10px;
+                        top: -50px;
+                        ion-icon{
+                          color: rgb(131, 126, 126);
+                        } 
+                     }
+                }
+                .para{
+                    display: flex;
+                    justify-content: space-between;
+                    height: 45px;
+                    margin-bottom: 40px;
+                    button{
+                        border-radius: 15px;
+                        width: 120px;
+                        color: rgb(247, 255, 255);
+                        background-color: rgb(255, 212, 20);
+                        border-color: transparent;
+                        ion-icon{
+                        }
+                    }
+                    p{
+                        color: rgb(158, 158, 158);
+                        font-family: "Lora", serif;
+                        line-height: 30px;
+                        margin-bottom: 40px;
+                        a{
+                            text-decoration: none;
+                            color: rgb(131, 126, 126);
+                            right: 10px;
+                            top: -50px;
+                            ion-icon{
+                              color: rgb(131, 126, 126);
+                            } 
+                         }
+                }
+               
+                
+            }
+        }
+    }
+      
+        
+    } 
+    #Pastors{
+        width: 100%;
+        .pastoring{
+            .pastor{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .pastor_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+        }
+        .pastor-img{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 3rem;
+            border: thin solid transparent;
+            .pastors-img{
+                border: thin solid transparent;
+                text-align: center;
+                img{
+                  height: 350px;
+                }
+                h4{
+                    line-height: 45px;
+                    font-weight: 400;
+                }
+                h5{
+                   font-size: small;
+                }
+                a{
+                    ion-icon{
+                    }
+                }
+            }
+        }
+    } 
+    #contact{
+        width: 100%;
+        .contacting{
+            .contacts{
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                .contact_line{
+                  border-bottom: 1px solid rgb(158, 158, 158);
+                  width: 130px;
+                  margin-bottom: 15px;
+                }
+                h5{
+    
+                }
+            }
+            h1{
+             font-size: 35px;
+             text-transform: capitalize;
+            }
+            p{
+    
+            }
+        }
+        .form{
+            width: 80%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+            background-color: transparent !important;
+            #form_contact{
+                width: 45%;
+                height: 500px;
+                margin-top: 0 !important;
+                .form-cantacts{
+                    margin-block: 20px;
+                    background-color: rgb(247, 243, 243);
+                    padding: 5px;
+                    h3{
+                        font-size: 20px;
+                        margin-left: 15px;
+                        ion-icon{
+                        }
+                    }
+                    p{
+                     margin-left: 15px;
+                        a{ 
+                        }
+                    }
+                }
+            }
+            #form_form{
+                width: 50%;
+                height: 500px;
+                margin-top: 0;
+                background-color: rgb(247, 243, 243);
+                padding: 20px;
+                form{
+                    .mb-3{
+                        input{
+                          
+                           &::placeholder{
+                            
+                           }
+                        }
+                    }
+                    .form-control{
+                       
+                    }
+                    .btn{
+                      width: 200px !important;
+                      padding: 10px; 
+                    }
+                }
+            }
+        }   
+        .gallery{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            height: 430px;
+            .gallery-img{
+                height: 400px;
+                width: 350px;
+                cursor: zoom-in;
+                img{
+                  height: 100%;
+                  width: 100%;
+                }
+                a{ 
+                    position: relative;
+                    bottom: 200px;
+                    left: 150px;
+                    padding: 20px;
+                    border-radius: 50%;
+                    ion-icon{
+                    }
+                }
+            }
+        }
+        
+    } 
+    footer{
+        height: 600px;
+        #foot_parent{
+            flex-direction: row;
+            justify-content: center;
+    
+            .foot_child{
+                height: 500px; 
+                width: 300px;
+                h3{
+                  font-size: 25px ;
+                  margin-block: 55px;
+                }
+                a{
+                    ion-icon{
+    
+                    }
+                }
+                p{
+                    text-align: start;
+                }
+                }
+            }
+      
+    }
+    
+}
